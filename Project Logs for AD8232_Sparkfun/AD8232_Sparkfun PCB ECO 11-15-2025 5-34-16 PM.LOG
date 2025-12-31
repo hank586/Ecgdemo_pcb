@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=REFOUT Pin=*-2
+Add Pin To Net: Unknown Pin: Pin *1-PAD
+Added Pin To Net: NetName=Net*1_18 Pin=*-2
+Change Net Name : Old Net Name=Net*1_18 New Net Name=REFIN

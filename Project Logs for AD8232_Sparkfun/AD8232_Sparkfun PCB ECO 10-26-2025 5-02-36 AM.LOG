@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=3.3V Pin=*1-2
+Removed Pin From Net: NetName=3.3V Pin=*1-6
+Removed Pin From Net: NetName=3.3V Pin=C6-1
+Removed Pin From Net: NetName=3.3V Pin=R3-2
+Removed Pin From Net: NetName=3.3V Pin=R12-2
+Add Pin To Net: Unknown Pin: Pin *1-PAD
+Added Pin To Net: NetName=Net*1_2 Pin=*1-2
+Added Pin To Net: NetName=Net*1_2 Pin=R3-2
+Added Net: Name=Net*1_2
+Added Pin To Net: NetName=Net*1_6 Pin=*1-6
+Added Pin To Net: NetName=Net*1_6 Pin=C6-1
+Added Pin To Net: NetName=Net*1_6 Pin=R12-2
+Added Net: Name=Net*1_6

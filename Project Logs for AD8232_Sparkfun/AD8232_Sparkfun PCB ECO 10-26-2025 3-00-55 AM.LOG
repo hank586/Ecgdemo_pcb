@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=SDN Pin=R15-1
+Add Pin To Net: Unknown Pin: Pin *1-PAD
+Added Pin To Net: NetName=SDN Pin=*3-6
+Added Pin To Net: NetName=3.3V Pin=R15-1
+Added Pin To Net: NetName=SDN Pin=R15-2
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component C3 10nF 0805 capacitor_1
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component C4 0.33uF 0805 capacitor
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component C7 0.1uF 0805 capacitor
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component R3 180k 0805 resistor
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component R7 1M 0805 resistor
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component R10 10M 0805 resistor_1
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component R11 10M 0805 resistor_1
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component R13 10M 0805 resistor_1

@@ -1,0 +1,2 @@
+Change Component Footprint: Designator=* Old Footprint=3PIN connector New Footprint=3pin header footprint
+Add Pin To Net: Unknown Pin: Pin *1-PAD

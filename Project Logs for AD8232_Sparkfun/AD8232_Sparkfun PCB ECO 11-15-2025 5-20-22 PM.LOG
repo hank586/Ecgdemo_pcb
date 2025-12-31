@@ -1,0 +1,13 @@
+Change Component Designator: OldDesignator= NewDesignator=*1
+Added Component: Designator=*(3PIN connector)
+Add Pin To Net: Unknown Pin: Pin *1-PAD
+Added Pin To Net: NetName=REFOUT Pin=*-2
+Added Pin To Net: NetName=IN+ Pin=*-3
+Added Pin To Net: NetName=IN+ Pin=*1-2
+Added Pin To Net: NetName=IN+ Pin=R3-2
+Added Net: Name=IN+
+Added Pin To Net: NetName=IN- Pin=*-1
+Added Pin To Net: NetName=IN- Pin=*1-3
+Added Pin To Net: NetName=IN- Pin=R4-2
+Added Net: Name=IN-
+Added Member To Class: ClassName=AD8232_Sparkfun Member=Component * 3PIN connector

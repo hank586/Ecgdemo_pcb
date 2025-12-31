@@ -1,0 +1,25 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [AD8232_Sparkfun.PrjPcb]
+   Generated File[AD8232_Sparkfun.GTO]
+   Generated File[AD8232_Sparkfun.GTP]
+   Generated File[AD8232_Sparkfun.GTS]
+   Generated File[AD8232_Sparkfun.GTL]
+   Generated File[AD8232_Sparkfun.GBL]
+   Generated File[AD8232_Sparkfun.GBS]
+   Generated File[AD8232_Sparkfun.GBP]
+   Generated File[AD8232_Sparkfun.GBO]
+   Generated File[AD8232_Sparkfun.GKO]
+   Generated File[AD8232_Sparkfun.GPT]
+   Generated File[AD8232_Sparkfun.GPB]
+   Generated File[AD8232_Sparkfun.GD1]
+   Generated File[AD8232_Sparkfun.GG1]
+   Generated File[AD8232_Sparkfun.GM]
+   Generated File[AD8232_Sparkfun.EXTREP]
+   Generated File[AD8232_Sparkfun.REP]
+
+
+Files Generated   : 16
+Documents Printed : 0
+
+Finished Output Generation At 6:58:04 AM On 12/10/2025
